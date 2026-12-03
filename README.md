@@ -8,17 +8,17 @@ The web application provides country profiles, country comparison, dimension ran
 
 ## Current dataset
 
-Snapshot: `cdi-2024-v1.1-20260921-global`
+Snapshot: `cdi-2025-v1.1-20261203-global`
 
 The country scope contains 195 states: 193 United Nations member states, the Holy See, and the State of Palestine.
 
 | Ranking | Countries included |
 | --- | ---: |
-| CDI total score | 156 |
+| CDI total score | 169 |
 | Economy | 186 |
 | Knowledge and innovation | 195 |
 | Health | 194 |
-| Infrastructure | 159 |
+| Infrastructure | 173 |
 
 A country enters a dimension ranking when every indicator required by that dimension is available. A CDI total is calculated when all nine indicators and the non-renewable resource-rent input are available.
 
@@ -66,7 +66,7 @@ Infrastructure indicators are normalized as follows:
 ```text
 Electricity = L(kWh per person; 500, 10,000)
 Internet    = Internet-use percentage
-LPI         = V(Logistics Performance Index; 1, 5)
+LPI         = V(Logistics input; 1, 5)
 Water       = Population using at least basic drinking-water services (%)
 ```
 
@@ -88,23 +88,25 @@ T = [max(60 - K, 0) / 60]²
 P = 0.30E × X × T
 ```
 
-`P` is zero when `N ≤ 10` or `K ≥ 60`. The current snapshot applies the adjustment to 24 countries.
+`P` is zero when `N ≤ 10` or `K ≥ 60`. The current snapshot applies the adjustment to 26 countries.
 
 ## Data selection
 
 - Target-year observations are used when available; otherwise the latest available observation is used and its actual year is retained.
-- UNSD 2022 electricity data are used where the World Bank series has no country value.
-- The PCT, Nature Index, and Highly Cited Researchers source tables contain all reported positive country values; countries absent from those tables are recorded as zero.
+- UNSD 2023 electricity data are used where the World Bank series has no country value.
+- Countries absent from complete PCT, Nature Index, and Highly Cited Researchers source tables are recorded as zero.
+- LPI 2.0 scores average complete modes against fixed 2024 thresholds and are converted to 1–5. Fallback order is 2024 LPI 2.0, 2023 LPI 2.0, then the previous survey score.
 - Dimension scores are calculated independently. Missing data in one dimension do not remove a country from another dimension ranking.
 
 ## Sources
 
-- [World Bank World Development Indicators](https://data.worldbank.org/): GNI per capita, life expectancy, electricity use, internet use, logistics performance, drinking-water services, and resource rents
-- [WIPO Statistics Database](https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf): 2024 PCT applications by country of origin
-- [Nature Index 2025 Research Leaders](https://www.nature.com/nature-index/research-leaders/2025/country/all/global): 2024 country Share
-- [Clarivate Highly Cited Researchers](https://clarivate.com/highly-cited-researchers/): 2025 country counts
-- [UNSD Energy Statistics Pocketbook](https://desapublications.un.org/file/21030/download): 2022 electricity use per capita
-- [World Bank Logistics Performance Index](https://lpi.worldbank.org/): 2023 and earlier LPI editions
+- [World Bank World Development Indicators](https://data.worldbank.org/): GNI per capita, life expectancy, electricity use, internet use, drinking-water services, and resource rents
+- [WIPO Statistics Database](https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf): 2025 PCT applications by country of origin
+- [Nature Index 2026 Research Leaders](https://www.nature.com/nature-index/research-leaders/2026/country/all/global): 2025 country Share
+- [Clarivate Highly Cited Researchers](https://clarivate.com/highly-cited-researchers/): 2026 and 2025 country award counts
+- [UNSD Energy Statistics Pocketbook](https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf): 2023 electricity use per capita
+- [World Bank LPI 2.0](https://lpi.worldbank.org/en/indicators/lpi-2-0) and [survey LPI](https://lpi.worldbank.org/en/about): logistics
+- [ITU DataHub](https://datahub.itu.int/data/?i=11624): internet use
 - [United Nations member-state records](https://www.un.org/about-us/member-states): country scope
 
 ## Project structure
@@ -139,6 +141,5 @@ npm test
 ## Update the dataset
 
 ```powershell
-python scripts/audit_global_coverage.py
-node scripts/update_resource_rents.mjs
+python scripts/refresh_snapshot.py
 ```

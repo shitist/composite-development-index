@@ -86,7 +86,7 @@ test("dimension availability is calculated independently from CDI eligibility", 
     economy: 186,
     knowledge: 195,
     health: 194,
-    infrastructure: 159
+    infrastructure: 173
   });
 });
 
@@ -130,10 +130,10 @@ test("resource adjustment is continuous at the 10% threshold and stops at K=60",
   assert.ok(calculateResourceAdjustment(80, 0, 10.001).points < 0.001);
 });
 
-test("the current sovereign snapshot applies the resource adjustment to 24 countries", () => {
+test("the current sovereign snapshot applies the resource adjustment to 26 countries", () => {
   const calculated = calculateDataset(COUNTRIES);
   const adjusted = calculated.filter((country) => country.result.adjustment?.applied);
-  assert.equal(adjusted.length, 24);
+  assert.equal(adjusted.length, 26);
   assert.ok(adjusted.some((country) => country.code === "BRN"));
   assert.ok(adjusted.some((country) => country.code === "KAZ"));
   assert.ok(!adjusted.some((country) => country.code === "NOR"));

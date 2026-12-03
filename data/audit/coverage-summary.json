@@ -3,9 +3,8 @@
   "sovereign_195": {
     "count": 195,
     "score_status": {
-      "calculated_with_substitution_or_inference": 107,
-      "insufficient_data": 39,
-      "fully_observed": 49
+      "calculated_with_substitution_or_inference": 169,
+      "insufficient_data": 26
     },
     "indicator_coverage": {
       "gni": {
@@ -21,16 +20,16 @@
         "available": 195,
         "missing": 0,
         "statuses": {
-          "inferred_zero": 74,
-          "observed": 121
+          "inferred_zero": 67,
+          "observed": 128
         }
       },
       "nature": {
         "available": 195,
         "missing": 0,
         "statuses": {
-          "inferred_zero": 13,
-          "observed": 182
+          "inferred_zero": 9,
+          "observed": 186
         }
       },
       "hcr": {
@@ -54,27 +53,27 @@
         "missing": 3,
         "statuses": {
           "missing": 3,
-          "observed": 145,
+          "observed": 40,
           "substituted_alternative_source": 46,
-          "substituted_older_year": 1
+          "substituted_older_year": 106
         }
       },
       "internet": {
-        "available": 187,
-        "missing": 8,
+        "available": 188,
+        "missing": 7,
         "statuses": {
-          "missing": 8,
-          "observed": 180,
-          "substituted_older_year": 7
+          "missing": 7,
+          "observed": 175,
+          "substituted_older_year": 13
         }
       },
       "lpi": {
-        "available": 167,
-        "missing": 28,
+        "available": 186,
+        "missing": 9,
         "statuses": {
-          "missing": 28,
-          "observed": 137,
-          "substituted_older_year": 30
+          "calculated": 181,
+          "missing": 9,
+          "substituted_older_year": 5
         }
       },
       "water": {
@@ -88,20 +87,19 @@
       }
     },
     "missing_by_indicator": {
-      "lpi": 28,
+      "lpi": 9,
       "water": 8,
       "gni": 9,
       "electricity": 3,
-      "internet": 8,
+      "internet": 7,
       "life": 1
     }
   },
   "extended_master": {
     "count": 219,
     "score_status": {
-      "insufficient_data": 62,
-      "calculated_with_substitution_or_inference": 108,
-      "fully_observed": 49
+      "insufficient_data": 47,
+      "calculated_with_substitution_or_inference": 172
     },
     "indicator_coverage": {
       "gni": {
@@ -117,16 +115,16 @@
         "available": 219,
         "missing": 0,
         "statuses": {
-          "inferred_zero": 97,
-          "observed": 122
+          "inferred_zero": 91,
+          "observed": 128
         }
       },
       "nature": {
         "available": 219,
         "missing": 0,
         "statuses": {
-          "inferred_zero": 31,
-          "observed": 188
+          "inferred_zero": 28,
+          "observed": 191
         }
       },
       "hcr": {
@@ -150,27 +148,27 @@
         "missing": 6,
         "statuses": {
           "missing": 6,
-          "observed": 148,
+          "observed": 40,
           "substituted_alternative_source": 64,
-          "substituted_older_year": 1
+          "substituted_older_year": 109
         }
       },
       "internet": {
-        "available": 190,
-        "missing": 29,
+        "available": 191,
+        "missing": 28,
         "statuses": {
-          "missing": 29,
-          "observed": 182,
-          "substituted_older_year": 8
+          "missing": 28,
+          "observed": 177,
+          "substituted_older_year": 14
         }
       },
       "lpi": {
-        "available": 168,
-        "missing": 51,
+        "available": 207,
+        "missing": 12,
         "statuses": {
-          "missing": 51,
-          "observed": 138,
-          "substituted_older_year": 30
+          "calculated": 202,
+          "missing": 12,
+          "substituted_older_year": 5
         }
       },
       "water": {
@@ -184,31 +182,12 @@
       }
     },
     "missing_by_indicator": {
-      "internet": 29,
-      "lpi": 51,
+      "internet": 28,
       "water": 13,
+      "lpi": 12,
       "gni": 22,
       "electricity": 6,
       "life": 2
     }
-  },
-  "electricity_source_comparison": {
-    "overlap": 149,
-    "median_absolute_percent_difference": 8.13312802256345,
-    "p90_absolute_percent_difference": 19.050269954904223
-  },
-  "unmatched": {
-    "un_members": [],
-    "wipo": [],
-    "un_electricity": [
-      "Falkland Islands (Malvinas)",
-      "Other Asia",
-      "Saint Martin (French Part)"
-    ],
-    "nature": [
-      "French Guiana"
-    ],
-    "clarivate": []
-  },
-  "invalid": []
+  }
 }

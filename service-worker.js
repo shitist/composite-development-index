@@ -1,16 +1,18 @@
-const CACHE_NAME = "cdi-v1.1-touch-picker-20261001a";
+const CACHE_NAME = "cdi-v1.1-20261203b";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./css/styles.css?v=20260922a",
   "./css/refinement.css?v=20260923b",
   "./assets/fonts/inter-variable.woff2",
-  "./js/app.js?v=20261001a",
+  "./js/app.js?v=20261203b",
+  "./css/rank-history.css?v=20261203",
+  "./js/previous-edition.js?v=20261203",
   "./js/regions.js?v=20260923a",
   "./js/compare-picker.js?v=20260923a",
   "./js/country-motion.js?v=20260922b",
   "./js/calculator.js?v=20260921b",
-  "./js/data.js?v=20260921b",
+  "./js/data.js?v=20261203b",
   "./js/locale.js?v=20260921c",
   "./data/processed/global-cdi-coverage.json",
   "./data/processed/nonrenewable-resource-rents-2017-2021.json",

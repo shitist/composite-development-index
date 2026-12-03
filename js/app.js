@@ -1,9 +1,10 @@
 import { calculateDataset, FORMULA_VERSION } from "./calculator.js?v=20260921b";
-import { DIMENSIONS, INDICATORS, SNAPSHOT, SOURCES, STATUS_LABELS } from "./data.js?v=20260921b";
+import { DIMENSIONS, INDICATORS, SNAPSHOT, SOURCES, STATUS_LABELS } from "./data.js?v=20261203b";
 import { resolveDeviceLanguage } from "./locale.js?v=20260921c";
 import { createCountryMotion } from "./country-motion.js?v=20260922b";
 import { countryRegion } from "./regions.js?v=20260923a";
 import { bindComparePicker } from "./compare-picker.js?v=20260923a";
+import { PREVIOUS_EDITION } from "./previous-edition.js?v=20261203";
 
 const mountCountryMotion = createCountryMotion();
 let disposeComparePicker = () => {};
@@ -118,8 +119,8 @@ const TEXT = {
     sourceKicker: "来源",
     dataUse: "数据取值",
     dataRule1: "各项数据优先采用目标年份；目标年份缺失时，采用最近可用年份，并注明实际年份。",
-    dataRule2: "WDI 未收录人均用电量时，使用 UNSD 2022 年数据。",
-    dataRule3: "PCT、Nature 与 HCR 的来源表收录了全部正值国家，未列出的国家按 0 计算。",
+    dataRule2: "WDI 未收录人均用电量时，使用 UNSD 2023 年数据。",
+    dataRule3: "完整来源表中未列出的 PCT、Nature 与 HCR 数据按 0 计算。",
     dataRule4: "九项指标及资源租金数据齐全后计算 CDI；缺少任一项必要数据时，暂不显示总分。",
     installed: "CDI 已安装到设备。",
     offlineUnavailable: "离线模式暂不可用。",
@@ -220,8 +221,8 @@ const TEXT = {
     sourceKicker: "Sources",
     dataUse: "Data selection",
     dataRule1: "Target-year data are used when available. Otherwise, the latest available observation is used and its actual year is shown.",
-    dataRule2: "Where WDI has no electricity-use value, the UNSD 2022 value is used.",
-    dataRule3: "The PCT, Nature, and HCR tables include every positive country value; countries not listed are counted as 0.",
+    dataRule2: "Where WDI has no electricity-use value, the UNSD 2023 value is used.",
+    dataRule3: "Countries absent from complete PCT, Nature Index, or HCR tables are counted as zero.",
     dataRule4: "CDI is calculated when all nine indicators and the resource-rent input are available. If any required value is missing, no total is shown.",
     installed: "CDI has been installed.",
     offlineUnavailable: "Offline mode is currently unavailable.",
@@ -388,8 +389,23 @@ function statusClass(status) {
   return "qualified";
 }
 
+const LPI_MODE_NAMES = {
+  sea: { zh: "海运", en: "maritime" },
+  air: { zh: "航空", en: "air cargo" },
+  postal: { zh: "邮政", en: "postal" }
+};
+
+function lpiStatus(observation) {
+  const missing = observation.missing_modes ?? [];
+  if (!missing.length) return statusLabel(observation.status);
+  const labels = missing.map((mode) => LPI_MODE_NAMES[mode][state.language]);
+  return state.language === "en" ? "Missing " + labels.join(", ") : "缺" + labels.join("、") + "数据";
+}
+
 function sourceLabel(url) {
   if (!url) return "—";
+  if (url === SOURCES.lpi.url) return "LPI 2.0";
+  if (url.startsWith("https://datahub.itu.int/")) return "ITU";
   if (url.includes("worldbank.org")) return state.language === "en" ? "World Bank" : "世界银行";
   if (url.includes("wipo.int")) return "WIPO";
   if (url.includes("nature.com")) return "Nature Index";
@@ -419,6 +435,43 @@ function missingNames(country) {
     if (key === "resourceRent") return t("nonrenewableResourceRents");
     return INDICATORS[key] ? indicatorLabel(INDICATORS[key]) : key;
   });
+}
+
+function renderRankHistory(country) {
+  const previous = PREVIOUS_EDITION.results[country.code];
+  if (!previous || !country.result.eligible) return "";
+
+  const en = state.language === "en";
+  const currentScore = formatScore(country.result.total);
+  const previousScore = formatScore(previous.score);
+  const scoreDelta = Number((Number(currentScore) - Number(previousScore)).toFixed(2));
+  const rankDelta = previous.rank - country.rank;
+  const rankDistance = Math.abs(rankDelta);
+  const scoreLabel = `${scoreDelta > 0 ? "+" : ""}${scoreDelta.toFixed(2)}${en ? " pts" : " 分"}`;
+  const rankLabel = rankDelta === 0
+    ? (en ? "Same rank" : "名次不变")
+    : en ? `${rankDelta > 0 ? "Up" : "Down"} ${rankDistance} ${rankDistance === 1 ? "place" : "places"}`
+      : `${rankDelta > 0 ? "上升" : "下降"} ${rankDistance} 名`;
+
+  return `
+    <details class="rank-history">
+      <summary class="rank-history__bar">
+        <span class="rank-history__period">${en ? "Since the " + PREVIOUS_EDITION.year + " edition" : "较 " + PREVIOUS_EDITION.year + " 版"}</span>
+        <span class="rank-history__change"><strong>${scoreLabel}</strong><span>${rankLabel}</span></span>
+        <span class="rank-history__action">
+          <span class="rank-history__closed">${en ? "View history" : "查看往年"}</span>
+          <span class="rank-history__opened">${en ? "Collapse" : "收起"}</span>
+          <span class="rank-history__chevron" aria-hidden="true"></span>
+        </span>
+      </summary>
+      <table class="rank-history__table">
+        <thead><tr><th scope="col">${en ? "Edition" : "版次"}</th><th scope="col">${en ? "CDI score" : "CDI 得分"}</th><th scope="col">${en ? "Rank" : "CDI 排名"}</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">${en ? SNAPSHOT.editionYear + " edition" : SNAPSHOT.editionYear + " 版"}</th><td>${currentScore}</td><td>${country.rank} / ${ranked.length}</td></tr>
+          <tr><th scope="row">${en ? PREVIOUS_EDITION.year + " edition" : PREVIOUS_EDITION.year + " 版"}</th><td>${previousScore}</td><td>${previous.rank} / ${PREVIOUS_EDITION.rankedCount}</td></tr>
+        </tbody>
+      </table>
+    </details>`;
 }
 
 function renderCountry() {
@@ -471,6 +524,7 @@ function renderCountry() {
         </div>
         <div class="score-hero__rank">${rankMarkup}</div>
       </section>
+      ${renderRankHistory(country)}
 
       ${result.eligible && result.adjustment.applied ? `
         <section class="resource-adjustment" aria-labelledby="resource-adjustment-title">
@@ -527,7 +581,7 @@ function renderCountry() {
                   <th scope="row">${escapeHtml(indicatorLabel(meta))}</th>
                   <td data-label="${t("rawValue")}">${formatRaw(observation.value, meta.decimals)} <span class="unit">${escapeHtml(indicatorUnit(meta))}</span></td>
                   <td data-label="${t("year")}">${observation.year ?? "—"}</td>
-                  <td data-label="${t("status")}"><span class="status-badge status-badge--${statusClass(observation.status)}">${escapeHtml(statusLabel(observation.status))}</span></td>
+                  <td data-label="${t("status")}"><span class="status-badge status-badge--${statusClass(observation.status)}">${escapeHtml(key === "lpi" ? lpiStatus(observation) : statusLabel(observation.status))}</span></td>
                   <td data-label="${t("score")}"><strong>${result.indicators ? formatScore(result.indicators[key]) : "—"}</strong></td>
                   <td data-label="${t("source")}">${source ? `<a href="${escapeHtml(source)}" target="_blank" rel="noreferrer">${escapeHtml(sourceLabel(source))}<span class="external" aria-hidden="true">↗</span></a>` : "—"}</td>
                 </tr>`;

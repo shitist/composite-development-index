@@ -1,0 +1,892 @@
+﻿iso3,indicator,value,year,status,source,note
+ABW,electricity,7504.2,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+ABW,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+ABW,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+AFG,electricity,132.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+AFG,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+AFG,nature,1.88,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+AGO,gni,9840,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+AGO,electricity,353.45651089936,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+AGO,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+AGO,nature,1.24,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+ALB,gni,28170,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ALB,electricity,2986.37683793216,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ALB,pct,135.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ALB,nature,1.24,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+AND,gni,80950,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+AND,electricity,5727.6,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+AND,pct,6.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+AND,nature,0.22,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+ARE,electricity,15361.3558581519,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ARE,internet,100.0,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 15-74
+ARE,pct,210.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ARE,nature,101.27,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+ARG,gni,31920,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ARG,electricity,2835.02929835609,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+ARG,pct,38.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ARG,nature,135.92,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+ARM,gni,24020,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ARM,electricity,2477.66606230427,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ARM,internet,83.42620684,2024,substituted_older_year,https://datahub.itu.int/data/?i=11624,All ages.
+ARM,pct,10.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ARM,nature,11.44,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+ASM,electricity,3417.7,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+ASM,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+ASM,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+ATG,gni,34670,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ATG,electricity,3397.1,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+ATG,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ATG,nature,0.0,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+AUS,gni,69930,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+AUS,electricity,9794.70465620288,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+AUS,pct,1659.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+AUS,nature,1921.36,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+AUS,hcr,292,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+AUT,gni,77010,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+AUT,electricity,8050.13985960066,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+AUT,internet,91.92573373,2025,observed,https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=30000&date=2017:2026,
+AUT,pct,1507.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+AUT,nature,580.12,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+AZE,gni,25430,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+AZE,electricity,2443.83176040373,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+AZE,internet,90.80000181,2025,observed,https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=30000&date=2017:2026,
+AZE,pct,20.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+AZE,nature,13.42,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+BDI,gni,1250,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BDI,electricity,25.3,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+BDI,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BDI,nature,0.73,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+BEL,gni,75620,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BEL,electricity,6963.11546828735,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+BEL,internet,96.46077578,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-89
+BEL,pct,1292.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+BEL,nature,688.32,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+BEN,gni,4760,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BEN,electricity,122.660157242854,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BEN,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BEN,nature,2.51,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+BFA,gni,2890,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BFA,electricity,145.442772600416,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BFA,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BFA,nature,3.0,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+BGD,gni,10710,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BGD,electricity,632.095561915716,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BGD,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BGD,nature,36.71,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+BGR,gni,42170,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BGR,electricity,5469.91106465483,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BGR,internet,79.68352221,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-89
+BGR,pct,58.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+BGR,nature,18.01,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+BHR,gni,65500,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BHR,electricity,23845.7325939308,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BHR,pct,2.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+BHR,nature,0.81,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+BHS,electricity,5056.0,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+BHS,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BHS,nature,1.55,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+BIH,gni,25810,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BIH,electricity,3859.67872986136,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BIH,internet,90.10842515,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+BIH,pct,7.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+BIH,nature,3.54,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+BLR,gni,34310,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BLR,electricity,4415.26749854834,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BLR,internet,95.5295344,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 6-72: In the last 12 months
+BLR,pct,18.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+BLR,nature,7.48,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+BLZ,gni,14230,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BLZ,electricity,1629.7,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+BLZ,pct,2.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+BLZ,nature,0.02,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+BMU,electricity,8035.6,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+BMU,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BMU,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+BOL,gni,12530,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BOL,electricity,911.279541363447,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BOL,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BOL,nature,2.74,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+BRA,gni,22670,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BRA,electricity,3138.17702497183,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+BRA,internet,84.92315026,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 10 and older
+BRA,pct,616.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+BRA,nature,563.92,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+BRB,gni,24840,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BRB,electricity,3449.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+BRB,pct,2.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+BRB,nature,0.13,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+BRN,gni,95420,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BRN,electricity,10963.4099165588,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BRN,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BRN,nature,1.35,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+BTN,gni,18520,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BTN,electricity,4720.4,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+BTN,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BTN,nature,1.12,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+BWA,gni,19960,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+BWA,electricity,1660.36065445023,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+BWA,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+BWA,nature,2.18,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+CAF,gni,1390,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CAF,electricity,23.4,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+CAF,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+CAF,nature,0.13,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+CAN,gni,66820,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CAN,electricity,14654.6404772939,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+CAN,pct,2453.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CAN,nature,2355.77,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+CAN,hcr,215,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+CHE,gni,101690,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CHE,electricity,7111.18560526574,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+CHE,internet,97.32103855,2025,observed,https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=30000&date=2017:2026,
+CHE,pct,5008.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CHE,nature,1766.66,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+CHE,hcr,151,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+CHI,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+CHI,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+CHL,gni,35730,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CHL,electricity,4347.80178632131,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+CHL,pct,194.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CHL,nature,175.15,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+CHN,gni,29160,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CHN,electricity,7037.7366525311,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+CHN,internet,91.8,2025,observed,https://datahub.itu.int/data/?i=11624,"Aged 10 and older. From 2023 includes individuals reporting they have not used the Internet but have used mobile applications such as WeChat, Taobao, Douyin and others"
+CHN,pct,73614.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CHN,nature,52735.17,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+CHN,hcr,1484,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+CIV,gni,7750,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CIV,electricity,365.939620275798,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+CIV,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CIV,nature,2.87,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+CMR,gni,5700,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CMR,electricity,202.309153658266,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+CMR,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CMR,nature,13.89,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+COD,gni,1850,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+COD,electricity,126.980913924904,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+COD,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+COD,nature,12.09,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+COG,gni,6490,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+COG,electricity,270.963298210742,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+COG,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+COG,nature,1.5,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+COL,gni,22250,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+COL,electricity,1636.48031511464,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+COL,pct,63.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+COL,nature,49.51,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+COM,gni,4260,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+COM,electricity,130.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+COM,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+CPV,gni,12010,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CPV,electricity,852.3,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+CPV,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+CPV,nature,0.26,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+CRI,gni,30760,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CRI,electricity,2381.74249701627,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+CRI,internet,89.95280918,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 5 and older
+CRI,pct,10.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CRI,nature,9.12,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+CUB,electricity,1372.97795411804,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+CUB,pct,3.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CUB,nature,3.15,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+CUW,electricity,5610.16112382748,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+CUW,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+CUW,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+CYM,electricity,10203.8,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+CYM,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+CYM,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+CYP,gni,57390,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CYP,electricity,4070.58328093872,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+CYP,pct,72.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CYP,nature,31.66,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+CZE,gni,57870,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+CZE,electricity,6041.86066933055,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+CZE,internet,88.46604907,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16 and older
+CZE,pct,175.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+CZE,nature,369.11,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+DEU,gni,78140,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+DEU,electricity,6060.06025853081,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+DEU,internet,94.58132765,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+DEU,pct,16326.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+DEU,nature,5827.33,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+DEU,hcr,373,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+DJI,gni,8660,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+DJI,electricity,622.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+DJI,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+DJI,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+DMA,gni,22130,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+DMA,electricity,2126.7,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+DMA,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+DMA,nature,0.0,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+DNK,gni,85460,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+DNK,electricity,6373.09418323898,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+DNK,pct,1331.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+DNK,nature,826.6,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+DOM,gni,26980,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+DOM,electricity,2033.50549903186,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+DOM,pct,19.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+DOM,nature,1.52,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+DZA,gni,18240,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+DZA,electricity,1917.93927617172,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+DZA,pct,14.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+DZA,nature,29.86,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+ECU,gni,16290,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ECU,electricity,1639.38331264277,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ECU,internet,80.07074816,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 5 and older: The information applies to whether you have used the Internet from anywhere in the last 12 months
+ECU,pct,37.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ECU,nature,15.08,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+EGY,gni,19330,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+EGY,electricity,1555.43770012419,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+EGY,pct,56.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+EGY,nature,62.91,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+ERI,electricity,127.559570460824,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ERI,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+ERI,nature,0.11,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+ESP,gni,59830,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ESP,electricity,5336.60696718071,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+ESP,internet,96.30618568,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+ESP,pct,1593.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ESP,nature,1868.02,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+EST,gni,51370,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+EST,electricity,6161.10796026272,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+EST,pct,66.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+EST,nature,33.63,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+ETH,gni,3620,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ETH,electricity,157.375713073914,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ETH,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+ETH,nature,19.93,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+FIN,gni,66300,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+FIN,electricity,15056.931487402,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+FIN,internet,94.12793151,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-89
+FIN,pct,2889.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+FIN,nature,435.54,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+FJI,gni,15360,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+FJI,electricity,1074.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+FJI,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+FJI,nature,1.13,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+FRA,gni,65110,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+FRA,electricity,6536.42021575069,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+FRA,internet,89.58614784,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 15 and older
+FRA,pct,7900.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+FRA,nature,2850.78,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+FRA,hcr,121,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+FRO,electricity,7604.7,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+FRO,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+FRO,nature,0.24,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+FSM,gni,5080,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+FSM,electricity,602.0,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+FSM,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+FSM,nature,0.0,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+GAB,gni,21660,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GAB,electricity,1015.77343722922,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+GAB,pct,3.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+GAB,nature,2.15,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+GBR,gni,64210,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GBR,electricity,4207.69352540763,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+GBR,pct,5757.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+GBR,nature,4819.7,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+GBR,hcr,520,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+GEO,gni,27570,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GEO,electricity,3485.88518139455,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+GEO,pct,20.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+GEO,nature,10.41,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+GHA,gni,8080,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GHA,electricity,597.89561888093,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+GHA,pct,6.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+GHA,nature,20.88,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+GIB,electricity,5009.02641816471,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+GIB,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+GIB,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+GIN,gni,4730,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GIN,electricity,190.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+GIN,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+GIN,nature,0.51,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+GMB,gni,3660,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GMB,electricity,160.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+GMB,internet,57.1003917,2024,substituted_older_year,https://datahub.itu.int/data/?i=11624,Aged 3-100.
+GMB,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+GMB,nature,5.71,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+GNB,gni,3320,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GNB,electricity,80.6,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+GNB,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+GNB,nature,0.38,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+GNQ,gni,14610,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GNQ,electricity,854.94653677961,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+GNQ,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+GNQ,nature,1.08,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+GRC,gni,44310,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GRC,electricity,4782.23369741507,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+GRC,internet,89.15316116,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+GRC,pct,92.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+GRC,nature,140.56,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+GRD,gni,20170,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GRD,electricity,2065.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf#page=68,UNSD electricity consumption per capita; WDI value unavailable
+GRD,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+GRD,nature,0.1,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+GRL,electricity,7172.8,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+GRL,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+GRL,nature,1.12,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+GTM,gni,15020,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GTM,electricity,743.330063267809,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+GTM,pct,2.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+GTM,nature,1.44,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+GUM,electricity,8694.0,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+GUM,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+GUM,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+GUY,gni,80300,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+GUY,electricity,1265.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+GUY,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+GUY,nature,0.02,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+HKG,gni,88500,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+HKG,electricity,6311.31962626759,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+HKG,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+HKG,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+HKG,hcr,147,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+HND,gni,7270,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+HND,electricity,816.298027019585,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+HND,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+HND,nature,0.66,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+HRV,gni,50410,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+HRV,electricity,4630.38642594796,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+HRV,internet,85.90072913,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+HRV,pct,27.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+HRV,nature,49.11,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+HTI,gni,3130,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+HTI,electricity,63.4526551878237,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+HTI,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+HTI,nature,0.55,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+HUN,gni,48630,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+HUN,electricity,4824.65724311877,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+HUN,internet,92.80462302,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+HUN,pct,162.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+HUN,nature,152.34,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+IDN,gni,17190,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+IDN,electricity,1611.12326154019,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+IDN,internet,77.63236222,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 5 and older
+IDN,pct,16.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+IDN,nature,52.76,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+IMN,electricity,3707.0,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+IMN,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+IMN,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+IND,gni,11600,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+IND,electricity,1222.83150709045,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+IND,internet,70,2025,observed,https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=30000&date=2017:2026,
+IND,pct,3065.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+IND,nature,2437.38,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+IRL,gni,106310,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+IRL,electricity,6497.01232612624,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+IRL,pct,627.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+IRL,nature,181.36,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+IRN,gni,19660,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+IRN,electricity,3910.49301665615,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+IRN,pct,406.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+IRN,nature,377.13,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+IRQ,gni,14290,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+IRQ,electricity,1755.7007442007,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+IRQ,pct,11.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+IRQ,nature,12.81,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+ISL,gni,83250,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ISL,electricity,47509.709381148,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+ISL,pct,66.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ISL,nature,32.89,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+ISR,gni,58870,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ISR,electricity,7202.84901410677,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+ISR,pct,1575.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ISR,nature,707.85,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+ITA,gni,62870,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ITA,electricity,5177.84271128204,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+ITA,internet,90.31610826,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+ITA,pct,3300.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ITA,nature,1971.22,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+JAM,gni,13090,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+JAM,electricity,1202.10976780227,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+JAM,pct,2.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+JAM,nature,1.01,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+JOR,gni,12440,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+JOR,electricity,1961.50291927309,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+JOR,pct,14.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+JOR,nature,16.67,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+JPN,gni,58920,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+JPN,electricity,7531.21988298726,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+JPN,pct,47955.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+JPN,nature,3890.15,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+KAZ,gni,41090,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+KAZ,electricity,5666.70378361206,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+KAZ,pct,34.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+KAZ,nature,25.41,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+KEN,gni,6910,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+KEN,electricity,195.293727720461,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+KEN,pct,24.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+KEN,nature,31.73,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+KGZ,gni,9120,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+KGZ,electricity,2167.58323469773,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+KGZ,pct,3.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+KGZ,nature,1.99,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+KHM,gni,8390,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+KHM,electricity,1086.24163286382,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+KHM,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+KHM,nature,4.88,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+KIR,gni,6080,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+KIR,electricity,241.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+KIR,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+KIR,nature,0.01,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+KNA,gni,36430,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+KNA,electricity,4339.4,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+KNA,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+KNA,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+KOR,gni,64210,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+KOR,electricity,12071.3217199627,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+KOR,internet,96.09182149,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 3 and older
+KOR,pct,25006.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+KOR,nature,2827.28,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+KWT,electricity,16626.0215144663,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+KWT,internet,100,2025,observed,https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=30000&date=2017:2026,
+KWT,pct,4.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+KWT,nature,10.75,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+LAO,gni,9800,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+LAO,electricity,1502.4803023082,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+LAO,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+LAO,nature,0.87,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+LBN,electricity,847.577025133819,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+LBN,pct,2.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+LBN,nature,10.6,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+LBR,gni,1840,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+LBR,electricity,84.8,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+LBR,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+LBR,nature,0.8,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+LBY,gni,17150,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+LBY,electricity,5155.92486298986,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+LBY,pct,5.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+LBY,nature,0.52,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+LCA,gni,26180,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+LCA,electricity,2158.8,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+LCA,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+LCA,nature,0.0,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+LIE,electricity,10139.4,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD 2023 electricity consumption per capita; WDI value unavailable
+LIE,pct,160.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+LIE,nature,0.24,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+LKA,gni,16750,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+LKA,electricity,695.108596459208,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+LKA,internet,49.9,2024,substituted_older_year,https://datahub.itu.int/data/?i=11624,Aged 5 and older.
+LKA,pct,21.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+LKA,nature,7.81,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+LSO,gni,3900,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+LSO,electricity,372.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+LSO,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+LSO,nature,0.39,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+LTU,gni,55010,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+LTU,electricity,4397.36718760277,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+LTU,pct,36.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+LTU,nature,21.78,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+LUX,gni,106640,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+LUX,electricity,10208.5971730934,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+LUX,internet,99.12902211,2025,observed,https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=30000&date=2017:2026,
+LUX,pct,409.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+LUX,nature,38.73,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+LVA,gni,45740,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+LVA,electricity,4037.8074288946,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+LVA,internet,94.42774547,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+LVA,pct,47.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+LVA,nature,13.14,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+MAC,electricity,8040.1,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+MAC,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+MAC,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+MAF,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+MAF,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+MAR,gni,10960,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MAR,electricity,1034.94711152936,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MAR,internet,91.18130964,2024,substituted_older_year,https://datahub.itu.int/data/?i=11624,ITU World Telecommunication Indicators Database
+MAR,pct,67.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MAR,nature,42.84,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+MCO,pct,19.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MCO,nature,1.34,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+MDA,gni,19990,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MDA,electricity,2550.04982712444,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MDA,pct,6.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MDA,nature,0.72,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+MDG,gni,1910,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MDG,electricity,76.7402902103166,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MDG,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+MDG,nature,4.81,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+MDV,gni,25600,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MDV,electricity,1995.7,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+MDV,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+MDV,nature,0.14,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+MEX,gni,25070,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MEX,electricity,2595.30917361454,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+MEX,pct,176.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MEX,nature,176.17,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+MHL,gni,10590,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MHL,electricity,1535.0,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+MHL,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MHL,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+MKD,gni,26680,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MKD,electricity,3301.43354460389,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MKD,internet,93.1,2025,observed,https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=30000&date=2017:2026,
+MKD,pct,5.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MKD,nature,2.11,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+MLI,gni,3400,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MLI,electricity,171.0,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+MLI,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+MLI,nature,5.77,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+MLT,gni,64900,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MLT,electricity,5138.46429707813,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MLT,pct,38.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MLT,nature,4.46,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+MMR,gni,5890,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MMR,electricity,296.311431846967,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MMR,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+MMR,nature,1.12,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+MNE,gni,35700,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MNE,electricity,4691.07092738864,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MNE,internet,94.10788648,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+MNE,pct,8.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MNE,nature,2.56,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+MNG,gni,18460,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MNG,electricity,2968.97288574519,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MNG,pct,8.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MNG,nature,4.08,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+MNP,electricity,5389.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+MNP,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+MNP,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+MOZ,gni,1540,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MOZ,electricity,389.613397133718,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MOZ,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+MOZ,nature,4.35,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+MRT,gni,7640,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MRT,electricity,298.0,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+MRT,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MRT,nature,0.37,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+MUS,gni,37000,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MUS,electricity,2587.93895225397,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MUS,pct,42.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MUS,nature,0.92,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+MWI,gni,1880,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MWI,electricity,75.1,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+MWI,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+MWI,nature,13.36,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+MYS,gni,40070,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+MYS,electricity,5417.59299040744,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+MYS,internet,98.28006046,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 15 and older
+MYS,pct,124.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+MYS,nature,74.94,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+NAM,gni,11260,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+NAM,electricity,1246.15074397774,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+NAM,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+NAM,nature,1.53,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+NCL,electricity,11577.6,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD 2023 electricity consumption per capita; WDI value unavailable
+NCL,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+NCL,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+NER,gni,2150,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+NER,electricity,64.2561973382175,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+NER,internet,39.46909388,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 15 and older
+NER,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+NER,nature,0.84,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+NGA,gni,9230,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+NGA,electricity,140.562460777052,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+NGA,pct,9.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+NGA,nature,22.78,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+NIC,gni,8780,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+NIC,electricity,646.748041537621,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+NIC,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+NIC,nature,2.86,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+NLD,gni,85480,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+NLD,electricity,6446.72522933211,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+NLD,pct,4234.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+NLD,nature,1452.55,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+NLD,hcr,199,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+NOR,gni,107770,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+NOR,electricity,23698.9985510268,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+NOR,pct,630.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+NOR,nature,371.66,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+NPL,gni,6250,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+NPL,electricity,388.991231138023,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+NPL,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+NPL,nature,9.26,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+NRU,gni,20200,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+NRU,electricity,3040.0,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+NRU,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+NRU,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+NZL,gni,53600,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+NZL,electricity,7909.55358987361,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+NZL,pct,248.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+NZL,nature,209.92,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+OMN,electricity,8489.00452860512,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+OMN,pct,10.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+OMN,nature,14.85,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+PAK,gni,6430,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PAK,electricity,493.474798204845,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+PAK,pct,3.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+PAK,nature,75.22,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+PAN,gni,41770,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PAN,electricity,2242.23836732271,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+PAN,pct,14.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+PAN,nature,7.27,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+PER,gni,17540,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PER,electricity,1637.2742084774,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+PER,pct,48.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+PER,nature,15.88,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+PHL,gni,14460,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PHL,electricity,988.383741640782,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+PHL,pct,31.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+PHL,nature,15.74,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+PLW,gni,23480,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PLW,electricity,5005.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+PLW,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+PLW,nature,0.27,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+PNG,gni,4840,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PNG,electricity,440.2,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+PNG,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+PNG,nature,0.23,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+POL,gni,52290,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+POL,electricity,4565.47465695953,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+POL,internet,89.65309231,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+POL,pct,302.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+POL,nature,538.3,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+PRI,gni,35330,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PRI,electricity,5136.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD 2023 electricity consumption per capita; WDI value unavailable
+PRI,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+PRI,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+PRK,electricity,793.582416849231,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+PRK,pct,4.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+PRK,nature,15.03,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+PRT,gni,52240,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PRT,electricity,5460.03742201087,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+PRT,internet,89.45162427,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+PRT,pct,252.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+PRT,nature,296.52,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+PRY,gni,19390,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PRY,electricity,2849.26599253906,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+PRY,internet,85.35536962,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 10 and older
+PRY,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+PRY,nature,0.93,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+PSE,gni,5310,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+PSE,electricity,1310.7,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+PSE,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+PSE,nature,2.72,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+PYF,electricity,2336.7,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD 2023 electricity consumption per capita; WDI value unavailable
+PYF,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+PYF,nature,1.61,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+QAT,gni,126290,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+QAT,electricity,19312.9593095721,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+QAT,pct,10.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+QAT,nature,29.17,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+ROU,gni,49550,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ROU,electricity,2682.05572553654,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ROU,internet,93.15054174,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+ROU,pct,48.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ROU,nature,55.72,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+RUS,gni,49220,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+RUS,electricity,7773.84795986971,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+RUS,internet,95.56605136,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 15-74
+RUS,pct,794.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+RUS,nature,462.66,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+RWA,gni,4070,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+RWA,electricity,79.2617184768255,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+RWA,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+RWA,nature,7.92,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+SAU,gni,74400,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SAU,electricity,11808.3482623934,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SAU,pct,479.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SAU,nature,268.36,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+SDN,gni,2140,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SDN,electricity,191.758153680979,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SDN,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+SDN,nature,2.14,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+SEN,gni,5100,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SEN,electricity,419.306383574864,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SEN,internet,62.25700961,2024,substituted_older_year,https://datahub.itu.int/data/?i=11624,Aged 12 and older: Includes individuals who have Internet access at their home or use the Internet outside their home.
+SEN,pct,3.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SEN,nature,6.78,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+SGP,gni,135750,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SGP,electricity,9946.72727212491,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SGP,internet,97.36776388,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+SGP,pct,2202.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SGP,nature,900.4,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+SLB,gni,2790,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SLB,electricity,129.0,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+SLB,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+SLB,nature,0.07,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+SLE,gni,3690,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SLE,electricity,40.2,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+SLE,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+SLE,nature,2.55,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+SLV,gni,13140,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SLV,electricity,1207.91525281733,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SLV,internet,82.24387,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 10 and older: The reference period for the household survey is the last 12 months.
+SLV,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SLV,nature,0.1,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+SMR,pct,4.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SMR,nature,0.05,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+SOM,gni,1640,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SOM,electricity,28.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+SOM,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+SOM,nature,1.34,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+SRB,gni,31780,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SRB,electricity,5165.73657901433,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SRB,internet,90.04391844,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+SRB,pct,26.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SRB,nature,24.99,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+SSD,electricity,53.1674041446127,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SSD,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+SSD,nature,0.39,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+STP,gni,6920,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+STP,electricity,372.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+STP,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+SUR,gni,21000,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SUR,electricity,2919.15117640847,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SUR,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+SUR,nature,0.38,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+SVK,gni,47920,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SVK,electricity,4713.49860070896,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+SVK,pct,44.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SVK,nature,38.12,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+SVN,gni,58880,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SVN,electricity,6416.74792795448,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+SVN,internet,91.56706052,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 16-74
+SVN,pct,95.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SVN,nature,74.99,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+SWE,gni,76090,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SWE,electricity,11974.2899150861,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+SWE,internet,95.76629783,2025,observed,https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=30000&date=2017:2026,
+SWE,pct,3862.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SWE,nature,1019.3,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+SWZ,gni,11390,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SWZ,electricity,1101.52539945382,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SWZ,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+SWZ,nature,0.69,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+SXM,electricity,6698.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+SXM,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+SXM,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+SYC,gni,34930,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+SYC,electricity,3996.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+SYC,pct,6.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SYC,nature,1.15,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+SYR,electricity,660.323368767823,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+SYR,pct,3.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+SYR,nature,0.5,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+TCA,electricity,6060.9,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+TCA,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+TCA,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+TCD,gni,2770,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TCD,electricity,12.7099086990113,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+TCD,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+TGO,gni,4090,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TGO,electricity,242.310824477747,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+TGO,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+TGO,nature,0.51,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+THA,gni,25570,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+THA,electricity,3080.42593787066,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+THA,internet,92.2589385,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 6 and older
+THA,pct,161.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+THA,nature,149.49,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+TJK,gni,8240,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TJK,electricity,1558.88148412316,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+TJK,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+TJK,nature,1.3,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+TKM,gni,22830,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TKM,electricity,3397.29225359724,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+TKM,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+TKM,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+TLS,gni,5120,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TLS,electricity,287.2,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+TLS,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+TLS,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+TON,gni,9240,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TON,electricity,707.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+TON,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+TON,nature,0.22,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+TTO,gni,36080,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TTO,electricity,6816.32321956717,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+TTO,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+TTO,nature,1.08,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+TUN,gni,14870,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TUN,electricity,1570.15792561588,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+TUN,internet,77.7,2025,observed,https://datahub.itu.int/data/?i=11624,ITU World Telecommunication Indicators Database
+TUN,pct,9.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+TUN,nature,13.68,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+TUR,gni,44630,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TUR,electricity,3872.92259548472,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+TUR,internet,89.77024003,2025,observed,https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=30000&date=2017:2026,
+TUR,pct,2112.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+TUR,nature,318.4,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+TUV,gni,11000,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TUV,electricity,910.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+TUV,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+TUV,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+TWN,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+TWN,nature,752.29,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+TZA,gni,4370,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+TZA,electricity,171.396923726414,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+TZA,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+TZA,nature,14.15,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+UGA,gni,3410,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+UGA,electricity,98.6702173815855,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+UGA,pct,7.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+UGA,nature,27.33,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+UKR,gni,18750,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+UKR,electricity,2598.61134989149,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+UKR,pct,110.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+UKR,nature,42.59,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+URY,gni,36330,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+URY,electricity,4013.18377080412,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+URY,pct,11.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+URY,nature,13.9,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+USA,gni,89490,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+USA,electricity,13063.5600394666,2025,observed,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,
+USA,pct,52935.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+USA,nature,26006.15,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-North%20America,Nature Index 2026 Research Leaders regional table
+USA,hcr,2606,2026,observed,https://clarivate.com/highly-cited-researchers/analysis/,Clarivate 2026 list award entries by primary affiliation
+UZB,gni,13640,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+UZB,electricity,2096.86748964073,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+UZB,pct,5.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+UZB,nature,35.08,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+VAT,internet,89.22070313,2024,substituted_older_year,https://datahub.itu.int/data/?i=11624,ITU World Telecommunication Indicators Database
+VAT,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+VAT,nature,0.62,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+VCT,gni,22340,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+VCT,electricity,1434.6,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+VCT,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+VCT,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+VEN,electricity,2361.79255576984,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+VEN,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+VEN,nature,2.06,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-South%20America,Nature Index 2026 Research Leaders regional table
+VGB,electricity,4577.4,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+VGB,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+VGB,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+VIR,electricity,7921.7,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+VIR,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+VIR,nature,0,2025,inferred_zero,https://www.nature.com/nature-index/research-leaders/2026/country/all/global,No positive 2025 Share in Nature Index regional country tables
+VNM,gni,17580,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+VNM,electricity,2755.87065139803,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+VNM,internet,87.12,2025,observed,https://datahub.itu.int/data/?i=11624,ITU World Telecommunication Indicators Database
+VNM,pct,20.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+VNM,nature,60.74,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+VUT,gni,4970,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+VUT,electricity,248.4,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+VUT,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+VUT,nature,0.07,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+WSM,gni,9300,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+WSM,electricity,835.5,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+WSM,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+WSM,nature,0.02,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Asia%20Pacific,Nature Index 2026 Research Leaders regional table
+XKX,gni,19650,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+XKX,electricity,3217.6,2023,substituted_alternative_source,https://unstats.un.org/unsd/energystats/pubs/documents/2026pb-web.pdf,UNSD electricity consumption per capita; used only when the WDI electricity series is unavailable
+XKX,pct,0,2025,inferred_zero,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,No positive 2025 PCT applications in WIPO origin table
+XKX,nature,0.38,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Europe,Nature Index 2026 Research Leaders regional table
+YEM,electricity,99.0065732676733,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+YEM,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+YEM,nature,0.48,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Western%20Asia,Nature Index 2026 Research Leaders regional table
+ZAF,gni,15600,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ZAF,electricity,3308.19100048874,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ZAF,pct,193.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ZAF,nature,149.19,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+ZMB,gni,3990,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ZMB,electricity,513.817621767551,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ZMB,internet,29.7,2025,observed,https://datahub.itu.int/data/?i=11624,Aged 10 and older. Individuals with access to the Internet
+ZMB,pct,1.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ZMB,nature,5.08,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
+ZWE,gni,6390,2025,observed,https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.PP.CD?format=json&per_page=30000&date=2017:2026,
+ZWE,electricity,552.710943778885,2024,substituted_older_year,https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=30000&date=2017:2026,Target 2025; latest official value 2024
+ZWE,pct,3.0,2025,observed,https://www.wipo.int/edocs/statistics-country-profile/en/_list/l5.pdf,WIPO Statistics Database 2025 fact sheet; source updated 11/2026
+ZWE,nature,6.28,2025,observed,https://www.nature.com/nature-index/research-leaders/2026/country/all/regions-Africa,Nature Index 2026 Research Leaders regional table
