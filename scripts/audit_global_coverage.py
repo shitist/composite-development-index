@@ -16,13 +16,6 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-import pandas as pd
-import pdfplumber
-from lxml import html
-from openpyxl import load_workbook
-from pypdf import PdfReader
-
-
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "data" / "raw"
 PROCESSED_DIR = ROOT / "data" / "processed"
@@ -223,7 +216,9 @@ def normalize_name(value: str) -> str:
 def to_number(value: Any) -> float | int | None:
     if value is None:
         return None
-    if isinstance(value, (int, float)) and not pd.isna(value):
+    if isinstance(value, (int, float)):
+        if isinstance(value, float) and math.isnan(value):
+            return None
         return int(value) if float(value).is_integer() else float(value)
     text = str(value).strip().replace(",", "")
     if not text or text.lower() in {"n.a.", "n.a", "na", "nan", ".."}:
@@ -274,6 +269,8 @@ def resolve_name(name: str, name_index: dict[str, str]) -> str | None:
 
 def fetch_sovereign_scope(name_index: dict[str, str]) -> tuple[set[str], list[str], list[str]]:
     """Return the 193 UN members plus the Holy See and State of Palestine."""
+    from lxml import html
+
     source = fetch_text(UN_MEMBER_STATES_URL)
     (RAW_DIR / "un-member-states.html").write_text(source, encoding="utf-8")
     tree = html.fromstring(source)
@@ -333,6 +330,8 @@ def fetch_world_bank_series(master_codes: set[str]) -> dict[str, dict[str, Obser
 
 
 def parse_wipo(name_index: dict[str, str]) -> tuple[dict[str, Observation], list[str]]:
+    from openpyxl import load_workbook
+
     workbook = load_workbook(WIPO_FILE, read_only=True, data_only=True)
     sheet = workbook["A30"]
     output: dict[str, Observation] = {}
@@ -361,6 +360,8 @@ def parse_wipo(name_index: dict[str, str]) -> tuple[dict[str, Observation], list
 
 
 def parse_wipo_fact_sheet(name_index: dict[str, str]) -> tuple[dict[str, Observation], list[str], list[dict[str, Any]]]:
+    import pdfplumber
+
     if not WIPO_FACT_SHEET_FILE.exists():
         WIPO_FACT_SHEET_FILE.write_bytes(fetch_bytes(WIPO_FACT_SHEET_URL))
 
@@ -408,6 +409,8 @@ def parse_wipo_fact_sheet(name_index: dict[str, str]) -> tuple[dict[str, Observa
 
 
 def parse_un_electricity(name_index: dict[str, str]) -> tuple[dict[str, Observation], list[str], list[dict[str, Any]]]:
+    from pypdf import PdfReader
+
     if not UN_ENERGY_FILE.exists():
         request = urllib.request.Request(
             UN_ENERGY_PDF_URL,
@@ -485,6 +488,8 @@ def compare_electricity_sources(un_electricity: dict[str, Observation]) -> dict[
 
 
 def parse_nature(name_index: dict[str, str]) -> tuple[dict[str, Observation], list[str], list[dict[str, Any]]]:
+    import pandas as pd
+
     output: dict[str, Observation] = {}
     unmatched: list[str] = []
     raw_rows: list[dict[str, Any]] = []
@@ -535,6 +540,8 @@ def clarify_hcr_page(region: str, page: int) -> str:
 
 
 def hcr_page_summary(region: str) -> tuple[str, int, int]:
+    from lxml import html
+
     first = clarify_hcr_page(region, 1)
     tree = html.fromstring(first)
     rows = len(tree.xpath("//tbody[contains(concat(' ', normalize-space(@class), ' '), ' hcr-member ')]"))
@@ -564,6 +571,8 @@ def parse_clarivate(name_index: dict[str, str]) -> tuple[dict[str, Observation],
                     continue
                 output[code] = Observation(int(row["current_list_entries"]), 2025, "observed", CLARIVATE_LIST_URL, "Current online list entries; cached from this audit date")
             return output, sorted(set(unmatched)), cached
+
+    from lxml import html
 
     main_source = fetch_text(CLARIVATE_LIST_URL)
     tree = html.fromstring(main_source)

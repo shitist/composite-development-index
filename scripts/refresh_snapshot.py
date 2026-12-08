@@ -151,6 +151,7 @@ def main():
     snapshot = payload["snapshot"]
     snapshot.update(id="cdi-2025-v1.1-20261203-global", accessed=DATE)
     snapshot["policy"].update(
+        electricity_alternative="UNSD 2023 electricity consumption per capita only when WDI is unavailable",
         lpi_fallback="First complete LPI 2.0 year (2024, then 2023), then the previous official LPI observation",
         pct_2025="WIPO Statistics Database November 2026 fact sheet; omitted origins are inferred zero",
     )

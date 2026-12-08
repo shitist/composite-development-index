@@ -7,7 +7,7 @@
     "policy": {
       "world_bank_fallback": "GNI/life: two years; internet/water: five years; every fallback is labeled",
       "lpi_fallback": "First complete LPI 2.0 year (2024, then 2023), then the previous official LPI observation",
-      "electricity_alternative": "UNSD 2022 electricity consumption per capita only when WDI is unavailable",
+      "electricity_alternative": "UNSD 2023 electricity consumption per capita only when WDI is unavailable",
       "nature_absence": "inferred zero when absent from all complete regional non-zero tables",
       "hcr_absence": "inferred zero when absent from the complete country/region filter list",
       "cross_indicator_proxy": "not allowed",
