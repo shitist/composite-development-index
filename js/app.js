@@ -5,7 +5,7 @@ import { createCountryMotion } from "./country-motion.js?v=20260922b";
 import { countryRegion } from "./regions.js?v=20260923a";
 import { bindComparePicker } from "./compare-picker.js?v=20260923a";
 import { PREVIOUS_EDITION } from "./previous-edition.js?v=20261203";
-import { updateEditionLink } from "./edition-switch.js";
+import { replaceCountryHash, updateEditionLink } from "./edition-switch.js?v=20261209b";
 
 const mountCountryMotion = createCountryMotion();
 let disposeComparePicker = () => {};
@@ -481,6 +481,12 @@ function renderRankHistory(country) {
     </details>`;
 }
 
+function selectCountry(code) {
+  state.selectedCode = code;
+  replaceCountryHash(code);
+  renderAll();
+}
+
 function renderCountry() {
   const country = countryByCode(state.selectedCode);
   updateEditionLink(state.language, currentRoute(), country.code);
@@ -663,8 +669,7 @@ function renderCountry() {
       const firstVisible = pickerOptions.find((option) => !option.hidden);
       if (!firstVisible) return;
       event.preventDefault();
-      state.selectedCode = firstVisible.dataset.countryCode;
-      renderAll();
+      selectCountry(firstVisible.dataset.countryCode);
     }
   });
   pickerToggle.addEventListener("click", () => {
@@ -679,8 +684,7 @@ function renderCountry() {
   // Dismiss on outside clicks or keyboard navigation, not this focus change.
   pickerOptions.forEach((option) => {
     option.addEventListener("click", () => {
-      state.selectedCode = option.dataset.countryCode;
-      renderAll();
+      selectCountry(option.dataset.countryCode);
     });
   });
 }
@@ -807,7 +811,7 @@ function renderRanking() {
     row.addEventListener("click", () => {
       state.selectedCode = row.dataset.countryCode;
       renderAll();
-      window.location.hash = "country";
+      window.location.hash = `country/${state.selectedCode}`;
     });
   });
 }

@@ -36,22 +36,6 @@
   unicode-range: U+0025, U+002B-0039, U+2013, U+2212;
 }
 
-/* Bundled CJK subsets, so Chinese renders the same on every machine. */
-@font-face {
-  font-family: "CDI Sans SC";
-  src: url("../assets/fonts/cdi-sans-sc.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "CDI Serif SC";
-  src: url("../assets/fonts/cdi-serif-sc.woff2") format("woff2");
-  font-weight: 200 900;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
   --serif: "CDI Serif SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
   --sans: "IBM Plex Sans", "CDI Sans SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;

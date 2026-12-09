@@ -1,4 +1,4 @@
-CDI Sans SC (cdi-sans-sc.woff2) and CDI Serif SC (cdi-serif-sc.woff2)
+CDI Sans SC (cdi-sans-sc-*.woff2) and CDI Serif SC (cdi-serif-sc-*.woff2)
 are modified versions of the fonts below: subset to the characters this site
 uses, converted to WOFF2, and renamed so the subsets are never presented as the
 original families. The copyright and licence records inside the font files are

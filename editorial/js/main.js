@@ -2,7 +2,7 @@
 // the shared calculator, then render one of four views.
 
 import { SNAPSHOT } from "../../js/data.js";
-import { updateEditionLink } from "../../js/edition-switch.js";
+import { replaceCountryHash, updateEditionLink } from "../../js/edition-switch.js?v=20261209b";
 import { buildDataset } from "./dataset.js";
 import { esc } from "./format.js";
 import {
@@ -171,6 +171,7 @@ function wirePickers() {
         state.compareCodes = [...state.compareCodes, code];
       } else {
         state.selectedCode = code;
+        replaceCountryHash(code);
       }
       close();
       render();

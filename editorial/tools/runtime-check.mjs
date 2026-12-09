@@ -99,11 +99,13 @@ const afterPick = JSON.parse(
   await evaluate(`JSON.stringify({
     name: document.querySelector('#country-name').textContent,
     value: document.querySelector('#picker-country').value,
-    figure: document.querySelector('.bignum').textContent
+    figure: document.querySelector('.bignum').textContent,
+    hash: location.hash
   })`)
 );
 check("keyboard selection changes the country", afterPick.name !== "美国", afterPick.name);
 check("picker value follows the selection", afterPick.value.includes(afterPick.name), afterPick.value);
+check("country link follows the selection", afterPick.hash === `#country/${afterPick.value.match(/\(([A-Z]{3})\)$/)?.[1]}`, afterPick.hash);
 const focusState = JSON.parse(
   await evaluate(`JSON.stringify({
     active: document.activeElement?.id ?? null,

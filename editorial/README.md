@@ -30,8 +30,9 @@ described in `tools/README.md`.
 
 ## Fonts
 
-- The shared `assets/fonts/cdi-sans-sc.woff2` and `cdi-serif-sc.woff2` are subsets
-  of Noto Sans SC and Noto Serif SC under the SIL Open Font License 1.1
-  (`assets/fonts/OFL-NotoCJK.txt`).
+- Both layouts use the Noto Sans SC and Noto Serif SC subsets in `assets/fonts/`
+  under the SIL Open Font License 1.1 (`assets/fonts/OFL-NotoCJK.txt`). The
+  common subsets cover the site copy, data and country names. Extra glyphs
+  load on demand.
 - IBM Plex Sans for Latin text and Inter for numerals
   (`assets/fonts/inter-LICENSE.txt`).
