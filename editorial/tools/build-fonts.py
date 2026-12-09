@@ -22,20 +22,22 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(r"C:\Windows\Fonts")
-OUT_DIR = ROOT / "assets" / "fonts"
+OUT_DIR = ROOT.parent / "assets" / "fonts"
 
 TEXT_FILES = [
-    "index.html",
+    "../index.html",
+    "../classic.html",
+    "../js/app.js",
     "js/i18n.js",
     "js/labels.js",
-    "js/data.js",
+    "../js/data.js",
     "js/views/parts.js",
     "js/views/country.js",
     "js/views/compare.js",
     "js/views/ranking.js",
     "js/views/method.js",
-    "data/processed/global-cdi-coverage.json",
-    "data/processed/nonrenewable-resource-rents-2017-2021.json",
+    "../data/processed/global-cdi-coverage.json",
+    "../data/processed/nonrenewable-resource-rents-2017-2021.json",
 ]
 
 FONTS = [

@@ -1,7 +1,7 @@
 // Display vocabulary. Names and labels come from data.js so both editions use
 // the same terminology; this module only picks the active language.
 
-import { DIMENSIONS, INDICATORS, STATUS_LABELS } from "./data.js";
+import { DIMENSIONS, INDICATORS, STATUS_LABELS } from "../../js/data.js";
 import { isEnglish, t } from "./i18n.js";
 
 const REGION_NAMES = {

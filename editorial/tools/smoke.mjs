@@ -16,8 +16,8 @@ const { renderCompare } = await load("js/views/compare.js");
 const { renderRanking } = await load("js/views/ranking.js");
 const { renderMethod } = await load("js/views/method.js");
 
-const payload = JSON.parse(await readFile(new URL("data/processed/global-cdi-coverage.json", root), "utf8"));
-const rents = JSON.parse(await readFile(new URL("data/processed/nonrenewable-resource-rents-2017-2021.json", root), "utf8"));
+const payload = JSON.parse(await readFile(new URL("../data/processed/global-cdi-coverage.json", root), "utf8"));
+const rents = JSON.parse(await readFile(new URL("../data/processed/nonrenewable-resource-rents-2017-2021.json", root), "utf8"));
 
 const { dataset, ranked, stats } = buildDataset(payload, rents);
 

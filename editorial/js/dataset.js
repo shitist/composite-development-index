@@ -1,9 +1,9 @@
 // Turns the published snapshot into the calculated dataset used by every view.
 // Pure: no DOM, no fetch, so it can be exercised from Node.
 
-import { calculateDataset } from "./calculator.js";
-import { INDICATORS } from "./data.js";
-import { countryRegion } from "./regions.js";
+import { calculateDataset } from "../../js/calculator.js";
+import { INDICATORS } from "../../js/data.js";
+import { countryRegion } from "../../js/regions.js";
 import { buildStats } from "./stats.js";
 
 const regionDisplay = new Intl.DisplayNames(["zh-CN"], { type: "region" });

@@ -4,8 +4,8 @@
 
 | 脚本 | 作用 |
 |---|---|
-| `node tools/smoke.mjs` | 冒烟测试：用真实快照装配数据、渲染四个视图，并核对数值与审计快照一致（35 项）。失败时退出码为 1。 |
-| `node serve.mjs` | 本地预览服务，默认 `http://127.0.0.1:4173`（可传参：`node serve.mjs <目录> <端口>`）。 |
+| `node tools/smoke.mjs` | 冒烟测试：用真实快照装配数据、渲染四个视图，并核对数值与审计快照一致。失败时退出码为 1。 |
+| `node serve.mjs ..` | 本地预览服务，默认 `http://127.0.0.1:4173`（可传参：`node serve.mjs <目录> <端口>`）。 |
 | `node tools/runtime-check.mjs <port>` | 真实浏览器里的行为检查：下拉框置顶、键盘选择、语言切换、动效接线、打包字体是否生效、控制台是否干净。 |
 | `node tools/layout-probe.mjs <port> <url> <width> [mobile]` | 通过 DevTools 协议检查横向溢出元素，并收集控制台报错与警告。 |
 | `node tools/shot.mjs <port> <url> <width> <out.png> <mobile\|desktop> [maxHeight] [y] [js]` | 带设备模拟的整页截图；页面没渲染出来时会直接失败，不会存空白图。 |

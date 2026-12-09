@@ -1,7 +1,7 @@
 // Method view: the formula, the normalisation functions, the weights, the
 // resource adjustment with the countries it touches, and a worked example.
 
-import { SOURCES, SNAPSHOT } from "../data.js";
+import { SOURCES, SNAPSHOT } from "../../../js/data.js";
 import { esc, score, num } from "../format.js";
 import { isEnglish, t } from "../i18n.js";
 import { countryName, dimensionEntries, dimensionName } from "../labels.js";

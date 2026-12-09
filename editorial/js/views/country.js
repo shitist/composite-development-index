@@ -1,8 +1,8 @@
 // Country view: one country's score, its four dimensions against the world,
 // the nine indicators with their provenance, and the resource adjustment.
 
-import { INDICATORS, SNAPSHOT } from "../data.js";
-import { PREVIOUS_EDITION } from "../previous-edition.js";
+import { INDICATORS, SNAPSHOT } from "../../../js/data.js";
+import { PREVIOUS_EDITION } from "../../../js/previous-edition.js";
 import { esc, score, num, signed, share } from "../format.js";
 import { isEnglish, t } from "../i18n.js";
 import { percentileOf } from "../stats.js";

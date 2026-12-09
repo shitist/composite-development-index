@@ -2,60 +2,6 @@
    Data-journalism styling: masthead + dateline, serif headlines, sans data,
    dimension hues, global context on every bar, hatching for inferred values. */
 
-@font-face {
-  font-family: "IBM Plex Sans";
-  src: url("../assets/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "IBM Plex Sans";
-  src: url("../assets/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "IBM Plex Sans";
-  src: url("../assets/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "IBM Plex Sans";
-  src: url("../assets/fonts/ibm-plex-sans-latin-700-normal.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-/* Inter, restricted to numerals and arithmetic signs, so figures align in every table. */
-@font-face {
-  font-family: "CDI Numerals";
-  src: url("../assets/fonts/inter-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0025, U+002B-0039, U+2013, U+2212;
-}
-
-/* Bundled CJK subsets, so Chinese renders the same on every machine. */
-@font-face {
-  font-family: "CDI Sans SC";
-  src: url("../assets/fonts/cdi-sans-sc.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "CDI Serif SC";
-  src: url("../assets/fonts/cdi-serif-sc.woff2") format("woff2");
-  font-weight: 200 900;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
   /* paper & ink */
   --paper: #fdfcf8;
@@ -76,11 +22,6 @@
   --knowledge: #0f766e;
   --health: #a16207;
   --infrastructure: #6d4c94;
-
-  /* type */
-  --serif: "CDI Serif SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
-  --sans: "IBM Plex Sans", "CDI Sans SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-  --num: "CDI Numerals", "IBM Plex Sans", "CDI Sans SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
 
   /* rhythm */
   --max: 1360px;
@@ -210,6 +151,7 @@ code { font-family: var(--num); font-size: 0.95em; }
 .nav a[aria-current="page"]::after { background: var(--accent); }
 
 .masthead__tools { display: flex; align-items: center; gap: 10px; min-width: 0; align-self: stretch; }
+.masthead__actions { display: flex; gap: 8px; }
 .text-button {
   min-height: 36px;
   padding: 6px 12px;
@@ -220,6 +162,7 @@ code { font-family: var(--num); font-size: 0.95em; }
   transition: color 140ms ease, border-color 140ms ease, background-color 140ms ease;
 }
 .text-button:hover { border-color: var(--accent); color: var(--accent); }
+.edition-switch { display: inline-flex; align-items: center; text-decoration: none; white-space: nowrap; }
 
 /* ── page frame ───────────────────────────────────────────── */
 
@@ -706,7 +649,7 @@ table.data .muted { color: var(--muted); }
 }
 
 @media print {
-  .toprule, .nav, .picker, .controls, .footer { display: none; }
+  .toprule, .masthead__tools, .picker, .controls, .footer { display: none; }
   body { background: #fff; }
   .formula { background: transparent; color: var(--ink); border: 1px solid var(--line-strong); }
   .formula .eyebrow, .formula p { color: var(--ink-2); }

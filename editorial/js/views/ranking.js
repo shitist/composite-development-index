@@ -1,7 +1,7 @@
 // Ranking view: the distribution first, then the list. Selecting a row moves the
 // highlight on the histogram, so the reader always sees where a country sits.
 
-import { PREVIOUS_EDITION } from "../previous-edition.js";
+import { PREVIOUS_EDITION } from "../../../js/previous-edition.js";
 import { esc, score } from "../format.js";
 import { t } from "../i18n.js";
 import { histogram } from "../stats.js";

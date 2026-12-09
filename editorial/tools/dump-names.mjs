@@ -4,7 +4,7 @@
 
 import { readFile } from "node:fs/promises";
 
-const root = new URL("../", import.meta.url);
+const root = new URL("../../", import.meta.url);
 const payload = JSON.parse(await readFile(new URL("data/processed/global-cdi-coverage.json", root), "utf8"));
 const display = new Intl.DisplayNames(["zh-CN"], { type: "region" });
 

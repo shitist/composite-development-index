@@ -5,6 +5,7 @@ import { createCountryMotion } from "./country-motion.js?v=20260922b";
 import { countryRegion } from "./regions.js?v=20260923a";
 import { bindComparePicker } from "./compare-picker.js?v=20260923a";
 import { PREVIOUS_EDITION } from "./previous-edition.js?v=20261203";
+import { updateEditionLink } from "./edition-switch.js";
 
 const mountCountryMotion = createCountryMotion();
 let disposeComparePicker = () => {};
@@ -39,6 +40,7 @@ const TEXT = {
     display: "显示",
     mainNavigation: "主要导航",
     switchLanguage: "Switch to English",
+    switchEdition: "新版",
     displaySettings: "显示设置",
     closeDisplay: "关闭显示设置",
     density: "信息密度",
@@ -141,6 +143,7 @@ const TEXT = {
     display: "Display",
     mainNavigation: "Main navigation",
     switchLanguage: "切换到中文",
+    switchEdition: "New layout",
     displaySettings: "Display settings",
     closeDisplay: "Close display settings",
     density: "Information density",
@@ -327,8 +330,12 @@ function countryByCode(code) {
   return dataset.find((country) => country.code === code) ?? dataset.find((country) => country.code === "USA") ?? dataset[0];
 }
 
+function routeParts() {
+  return window.location.hash.slice(1).split("?")[0].split("/");
+}
+
 function currentRoute() {
-  const route = window.location.hash.replace("#", "").split("?")[0];
+  const [route] = routeParts();
   return views.has(route) ? route : "country";
 }
 
@@ -476,6 +483,7 @@ function renderRankHistory(country) {
 
 function renderCountry() {
   const country = countryByCode(state.selectedCode);
+  updateEditionLink(state.language, currentRoute(), country.code);
   const { result } = country;
   const missing = missingNames(country);
   const rankMarkup = result.eligible
@@ -872,6 +880,7 @@ function renderAll() {
 
 function updateRoute() {
   const route = currentRoute();
+  updateEditionLink(state.language, route, state.selectedCode);
   views.forEach((element, name) => { element.hidden = name !== route; });
   document.querySelectorAll("[data-route]").forEach((link) => {
     const active = link.dataset.route === route;
@@ -900,6 +909,7 @@ function renderChrome() {
   const languageButton = document.querySelector("#language-toggle");
   languageButton.textContent = state.language === "en" ? "中文" : "EN";
   languageButton.setAttribute("aria-label", t("switchLanguage"));
+  document.querySelector("#edition-switch").textContent = t("switchEdition");
   document.querySelector("#install-button").textContent = t("install");
   document.querySelector("#tweaks-toggle").textContent = t("display");
   document.querySelector("#tweaks-title").textContent = t("displaySettings");
@@ -1001,11 +1011,24 @@ function setupInstall() {
   window.addEventListener("appinstalled", () => showToast(t("installed")));
 }
 
-window.addEventListener("hashchange", updateRoute);
+function selectCountryFromHash() {
+  const [route, code] = routeParts();
+  if (route !== "country" || !code) return false;
+  const country = dataset.find((item) => item.code === code.toUpperCase());
+  if (!country || country.code === state.selectedCode) return false;
+  state.selectedCode = country.code;
+  return true;
+}
+
+window.addEventListener("hashchange", () => {
+  if (selectCountryFromHash()) renderCountry();
+  updateRoute();
+});
 setupTweaks();
 setupLanguage();
 setupCountryPickerDismissal();
 setupInstall();
+selectCountryFromHash();
 renderAll();
 
 if ("serviceWorker" in navigator && ["http:", "https:"].includes(window.location.protocol)) {

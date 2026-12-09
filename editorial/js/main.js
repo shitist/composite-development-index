@@ -1,7 +1,8 @@
 // Editorial edition bootstrap: load the published snapshot, calculate it with
 // the shared calculator, then render one of four views.
 
-import { SNAPSHOT } from "./data.js";
+import { SNAPSHOT } from "../../js/data.js";
+import { updateEditionLink } from "../../js/edition-switch.js";
 import { buildDataset } from "./dataset.js";
 import { esc } from "./format.js";
 import {
@@ -41,8 +42,8 @@ let rents = null;
 let snapshot = null;
 
 async function load() {
-  const countryUrl = new URL("../data/processed/global-cdi-coverage.json", import.meta.url);
-  const rentsUrl = new URL("../data/processed/nonrenewable-resource-rents-2017-2021.json", import.meta.url);
+  const countryUrl = new URL("../../data/processed/global-cdi-coverage.json", import.meta.url);
+  const rentsUrl = new URL("../../data/processed/nonrenewable-resource-rents-2017-2021.json", import.meta.url);
   const [countryResponse, rentsResponse] = await Promise.all([fetch(countryUrl), fetch(rentsUrl)]);
   if (!countryResponse.ok || !rentsResponse.ok) {
     throw new Error(`${t("loadFailed")}（HTTP ${countryResponse.status} / ${rentsResponse.status}）`);
@@ -79,6 +80,7 @@ function render() {
     });
   }
   main.innerHTML = html;
+  updateEditionLink(getLanguage(), state.route, state.selectedCode);
 
   document.querySelectorAll("[data-route]").forEach((link) => {
     if (link.dataset.route === state.route) link.setAttribute("aria-current", "page");
@@ -318,6 +320,8 @@ function renderChrome() {
   const toggle = document.querySelector("#lang-toggle");
   toggle.textContent = isEnglish() ? "中文" : "EN";
   toggle.setAttribute("aria-label", t("switchLanguage"));
+  document.querySelector("#edition-switch").textContent = t("switchEdition");
+  document.querySelector('link[rel="manifest"]').href = isEnglish() ? "./manifest.en.webmanifest" : "./manifest.webmanifest";
   document.querySelector("#footer").textContent = t("footerLine");
 }
 
@@ -325,6 +329,9 @@ document.querySelector("#lang-toggle").addEventListener("click", () => {
   const next = getLanguage() === "en" ? "zh" : "en";
   setLanguage(next);
   storeLanguage(next);
+  const url = new URL(window.location.href);
+  url.searchParams.set("lang", next);
+  window.history.replaceState(null, "", url);
   renderChrome();
   render();
 });
@@ -340,8 +347,8 @@ setLanguage(
 );
 
 try {
-  await load();
   renderChrome();
+  await load();
   syncRoute();
 } catch (error) {
   main.innerHTML = `
@@ -351,4 +358,8 @@ try {
       <p class="lede__copy">${esc(error.message)}</p>
       <p class="lede__copy">${esc(t("serveApp"))}</p>
     </div>`;
+}
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./service-worker.js").catch(() => {});
 }

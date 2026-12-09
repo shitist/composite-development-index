@@ -6,11 +6,13 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const output = path.join(root, "dist");
 const files = [
   "index.html",
+  "classic.html",
   "manifest.webmanifest",
   "manifest.en.webmanifest",
   "service-worker.js",
   "css",
   "js",
+  "editorial/js",
   "assets",
   "data/processed/global-cdi-coverage.json",
   "data/processed/nonrenewable-resource-rents-2017-2021.json",

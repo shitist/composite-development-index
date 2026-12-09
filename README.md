@@ -6,6 +6,8 @@ The Composite Development Index (CDI) measures national development through four
 
 The web application provides country profiles, country comparison, dimension rankings, source records, observation years, and data-status labels. It is a static Progressive Web App and can be installed on desktop and mobile devices.
 
+The editorial layout opens by default. Use the header link to switch between the editorial and classic layouts.
+
 ## Current dataset
 
 Snapshot: `cdi-2025-v1.1-20261203-global`
