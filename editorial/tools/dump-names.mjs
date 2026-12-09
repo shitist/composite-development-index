@@ -1,5 +1,4 @@
-// Prints every Chinese display name the pages can show, so the font subset
-// covers them even when another browser's locale data differs.
+// Prints Chinese names from Node's ICU and known browser variants for the font subset.
 // usage: node tools/dump-names.mjs
 
 import { readFile } from "node:fs/promises";
@@ -17,3 +16,6 @@ for (const country of payload.countries) {
   }
   console.log(name);
 }
+
+// Some browser locale data uses this name for PS.
+console.log("巴勒斯坦权力机构");

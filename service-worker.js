@@ -1,4 +1,4 @@
-const CACHE_NAME = "cdi-v1.1-20261209b";
+const CACHE_NAME = "cdi-v1.1-20261209c";
 const CJK_FONT_PATH = /\/assets\/fonts\/cdi-(?:sans|serif)-sc-(?:common|extra)\.woff2$/;
 const APP_SHELL = [
   "./",
