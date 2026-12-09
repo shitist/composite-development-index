@@ -1,0 +1,43 @@
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../assets/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../assets/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../assets/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../assets/fonts/ibm-plex-sans-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+/* Inter, restricted to numerals and arithmetic signs, so figures align in every table. */
+@font-face {
+  font-family: "CDI Numerals";
+  src: url("../assets/fonts/inter-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0025, U+002B-0039, U+2013, U+2212;
+}
+
+:root {
+  --serif: "CDI Serif SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  --sans: "IBM Plex Sans", "CDI Sans SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --num: "CDI Numerals", "IBM Plex Sans", "CDI Sans SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}

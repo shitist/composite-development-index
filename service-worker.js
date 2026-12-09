@@ -1,11 +1,19 @@
-const CACHE_NAME = "cdi-v1.1-20261203b";
+const CACHE_NAME = "cdi-v1.1-20261209c";
+const CJK_FONT_PATH = /\/assets\/fonts\/cdi-(?:sans|serif)-sc-(?:common|extra)\.woff2$/;
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./css/styles.css?v=20260922a",
-  "./css/refinement.css?v=20260923b",
+  "./classic.html",
+  "./css/typography.css",
+  "./css/cjk-fonts.css",
+  "./css/editorial.css",
+  "./css/styles.css?v=20261209",
+  "./css/refinement.css?v=20261209",
   "./assets/fonts/inter-variable.woff2",
-  "./js/app.js?v=20261203b",
+  "./assets/fonts/cdi-sans-sc-common.woff2",
+  "./assets/fonts/cdi-serif-sc-common.woff2",
+  "./js/app.js?v=20261209b",
+  "./js/edition-switch.js?v=20261209b",
   "./css/rank-history.css?v=20261203",
   "./js/previous-edition.js?v=20261203",
   "./js/regions.js?v=20260923a",
@@ -14,6 +22,23 @@ const APP_SHELL = [
   "./js/calculator.js?v=20260921b",
   "./js/data.js?v=20261203b",
   "./js/locale.js?v=20260921c",
+  "./js/calculator.js",
+  "./js/data.js",
+  "./js/regions.js",
+  "./js/previous-edition.js",
+  "./editorial/js/main.js?v=20261209b",
+  "./editorial/js/charts.js",
+  "./editorial/js/dataset.js",
+  "./editorial/js/format.js",
+  "./editorial/js/i18n.js",
+  "./editorial/js/labels.js",
+  "./editorial/js/motion.js",
+  "./editorial/js/stats.js",
+  "./editorial/js/views/compare.js",
+  "./editorial/js/views/country.js",
+  "./editorial/js/views/method.js",
+  "./editorial/js/views/parts.js",
+  "./editorial/js/views/ranking.js",
   "./data/processed/global-cdi-coverage.json",
   "./data/processed/nonrenewable-resource-rents-2017-2021.json",
   "./manifest.webmanifest",
@@ -41,8 +66,23 @@ self.addEventListener("activate", (event) => {
   );
 });
 
+async function loadCjkFont(request) {
+  const cache = await caches.open(CACHE_NAME);
+  const cached = await cache.match(request);
+  if (cached) return cached;
+  const response = await fetch(request);
+  if (response.ok) await cache.put(request, response.clone()).catch(() => {});
+  return response;
+}
+
 self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET" || !event.request.url.startsWith(self.location.origin)) return;
+  const url = new URL(event.request.url);
+  if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
+
+  if (CJK_FONT_PATH.test(url.pathname)) {
+    event.respondWith(loadCjkFont(event.request));
+    return;
+  }
 
   event.respondWith(
     fetch(event.request)
@@ -55,7 +95,10 @@ self.addEventListener("fetch", (event) => {
       })
       .catch(() => caches.match(event.request).then((cached) => {
         if (cached) return cached;
-        if (event.request.mode === "navigate") return caches.match("./index.html");
+        if (event.request.mode === "navigate") {
+          return caches.match(event.request, { ignoreSearch: true })
+            .then((page) => page ?? caches.match("./index.html"));
+        }
         return new Response("Offline", { status: 503, statusText: "Offline" });
       }))
   );

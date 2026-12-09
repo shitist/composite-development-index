@@ -1,17 +1,6 @@
 /* Editorial refinement: presentation only; data and interactions stay in app.js. */
-@font-face {
-  font-family: "CDI Numerals";
-  src: url("../assets/fonts/inter-variable.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  unicode-range: U+0025, U+002B-0039, U+2013, U+2212;
-}
-
 :root {
-  --data-font: "CDI Numerals", "IBM Plex Sans", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-  font-family: var(--data-font);
-  font-optical-sizing: none;
+  --data-font: var(--num);
   --ink: #171715;
   --muted: #686861;
   --line: #deded7;
@@ -40,6 +29,18 @@ body { min-width: 0; }
 .text-button, .compare-token, .ranking-row, .country-picker__option {
   transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
 }
+.edition-switch {
+  display: grid;
+  place-items: center;
+  padding-inline: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.wordmark__name, .page-intro h1, .page-intro__copy, .score-hero__identity h2, .section-heading h2,
+.method-grid h2, .missing-panel h2, .resource-adjustment__lead h2, .resource-method h3,
+.score-hero__rank .status-word, .score-hero__unavailable {
+  font-family: var(--serif);
+}
 
 .page-intro, .page-intro--compact {
   padding: clamp(40px, 5vw, 72px) 0 clamp(32px, 4vw, 56px);
@@ -49,13 +50,14 @@ body { min-width: 0; }
 .page-intro--split > :last-child { grid-column: 2; }
 .page-intro h1, .page-intro--compact h1 {
   font-size: clamp(38px, 4.5vw, 64px);
+  font-weight: 700;
   line-height: 1.14;
   letter-spacing: -0.045em;
 }
 .page-intro__copy { margin-top: 20px; font-size: clamp(15px, 1.2vw, 18px); }
 .section-kicker { margin-bottom: 16px; gap: 12px; font-size: 10px; letter-spacing: 0.14em; }
 .section-heading { margin-bottom: 28px; }
-.section-heading h2 { font-size: clamp(25px, 2.6vw, 36px); line-height: 1.2; }
+.section-heading h2 { font-size: clamp(25px, 2.6vw, 36px); font-weight: 700; line-height: 1.2; }
 
 .country-select-label { width: 100%; max-width: 400px; justify-self: end; }
 .country-picker__control { border: 1px solid var(--line); border-bottom: 2px solid var(--ink); }
@@ -70,7 +72,7 @@ select:disabled { opacity: 0.5; cursor: default; }
 .score-hero { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) minmax(0, 3fr); min-height: 300px; }
 .score-hero > * { min-width: 0; padding: clamp(24px, 2.7vw, 40px); }
 .score-hero__identity { background: var(--soft); gap: 24px; }
-.score-hero__identity h2 { margin: 0; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.12; overflow-wrap: anywhere; text-wrap: balance; }
+.score-hero__identity h2 { margin: 0; font-size: clamp(30px, 3.4vw, 48px); font-weight: 700; line-height: 1.12; overflow-wrap: anywhere; text-wrap: balance; }
 .eyebrow { font-size: 10px; letter-spacing: 0.1em; }
 .snapshot-label { font-size: 11px; line-height: 1.8; }
 .score-hero__value { font-size: clamp(76px, 9.5vw, 138px); letter-spacing: -0.07em; }
@@ -173,11 +175,12 @@ select:disabled { opacity: 0.5; cursor: default; }
 .formula-hero code, .resource-method code { font-family: var(--data-font); }
 .ranking-row > strong, .comparison-row > strong, .dimension-row__score,
 .dimension-row__contribution strong, .resource-adjustment__facts dd,
-.data-table td, .method-dimensions__weight {
+.data-table td, .method-dimensions__weight, .score-hero__rank strong, .rank-history__table td {
+  font-family: var(--num);
   font-variant-numeric: lining-nums tabular-nums;
   letter-spacing: 0;
 }
-.score-hero__value { font-variant-numeric: lining-nums tabular-nums; letter-spacing: -0.045em; }
+.score-hero__value { font-family: var(--num); font-weight: 600; font-variant-numeric: lining-nums tabular-nums; letter-spacing: -0.045em; }
 .tweaks { box-shadow: 0 12px 40px #17171516; }
 .tweaks input { accent-color: var(--accent); }
 

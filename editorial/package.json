@@ -1,0 +1,10 @@
+{
+  "name": "cdi-editorial",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node serve.mjs ..",
+    "smoke": "node tools/smoke.mjs"
+  }
+}
