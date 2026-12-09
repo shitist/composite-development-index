@@ -6,7 +6,7 @@ The Composite Development Index (CDI) measures national development through four
 
 The web application provides country profiles, country comparison, dimension rankings, source records, observation years, and data-status labels. It is a static Progressive Web App and can be installed on desktop and mobile devices.
 
-The editorial layout opens by default. Use the header link to switch between the editorial and classic layouts.
+The site opens in the new layout by default, with a header button to switch layouts.
 
 ## Current dataset
 
@@ -114,9 +114,12 @@ P = 0.30E × X × T
 ## Project structure
 
 ```text
-index.html                       Application shell
-css/styles.css                   Responsive interface
-js/app.js                        Views and interaction
+index.html                       New layout page
+classic.html                     Classic layout page
+css/editorial.css                New layout styles
+css/styles.css                   Classic layout styles
+editorial/js/main.js             New layout JavaScript entry point
+js/app.js                        Classic layout views and interactions
 js/calculator.js                 CDI calculations
 js/data.js                       Indicator metadata and sources
 data/processed/                  Browser-ready country data
